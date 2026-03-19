@@ -1,12 +1,12 @@
-Water Quality Prediction (Machine Learning & Time Series)
+**Water Quality Prediction (Machine Learning & Time Series)**
 South Africa Water Quality Challenge
 
 Dr Alex Bevan
 
-Project Overview
+**Project Overview**
 This project develops machine learning and time series models to predict key water quality indicators across South Africa using spatial and temporal data. The goal is both predictive accuracy and interpretability, with a particular focus on identifying environmental and climate drivers of water quality.
 
-Objectives
+**Objectives**
 
 1. Predict three core water quality measures:
 Alkalinity – water’s natural buffer against contaminants
@@ -18,7 +18,7 @@ Dissolved Reactive Phosphorus (DRP) – nutrient levels that indicate potential 
 3. Develop a deeper understanding of spatiotemporal dynamics in water systems
 
 
-Data Preparation
+**Data Preparation**
 
 The dataset was constructed through a series of:
 	•	outer merges across multiple data sources
@@ -30,13 +30,13 @@ This process produced a unified panel dataset capturing:
 	•	geographic identifiers
 	•	time-based observations
 
-Missingness was investigated and found to be:
+**Missingness** was investigated and found to be:
 	•	Non-random
 	•	Highly correlated with summer months and extreme weather conditions
 
 This supports the conclusion that missing values are driven by cloud coverage affecting satellite measurements. Rather than imputing blindly, this insight informs: targeted imputation strategies and modeling approaches robust to missingness
 
-Exploratory Data Analysis (EDA)
+**Exploratory Data Analysis (EDA)**
 
 Several key diagnostic steps were performed which provided flexibility for: feature selection, dimensionality reduction and model simplification
 
@@ -53,7 +53,7 @@ Identified predictive lags associated with each target
 Highlighted slow-moving environmental variables
 Incorporated temporal dependencies relevant to hydrological systems
 
-Modeling Strategy
+**Modeling Strategy**
 
 Machine Learning Component
 
@@ -86,7 +86,7 @@ This includes:
 This approach reflects the belief that time is not just another feature, rather it structures all other parts of the dataset.
 
 
-Key Takeaways
+**Key Takeaways**
 
 Missingness is structural, not random, and tied to environmental conditions
 
